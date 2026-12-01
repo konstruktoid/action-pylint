@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:0.13.10-python3.13-trixie@sha256:fcd93698a75c0fb5cd180788cab96e5b96c30461a03caf53c1d3fa5495fdd421 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.11-python3.13-trixie@sha256:0a0f08201c7f10fff2fac243c16ebaf38b99347ec2af8104713d494f82d9789f AS uv
 FROM konstruktoid/alpine:latest@sha256:731ddd017ad870339bca068e3eb8269e8a60bbdebca598c9ffc8de944844b77d
 
 LABEL org.opencontainers.image.title="action-pylint"
